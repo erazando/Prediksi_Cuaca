@@ -9,7 +9,7 @@ model = joblib.load("model.pkl")
 st.title("Prediksi Cuaca Hari Ini 🌦️")
 st.write("Masukkan data suhu, kelembaban, dan kecepatan angin untuk memprediksi apakah hari ini hujan atau tidak.")
 
-# Input manual user (atau nanti dari sensor/BMKG)
+# Input manual user
 suhu = st.slider("Suhu (°C)", 20.0, 40.0, 30.0)
 kelembaban = st.slider("Kelembaban (%)", 50, 100, 80)
 angin = st.slider("Kecepatan Angin (m/s)", 0.0, 10.0, 2.0)
